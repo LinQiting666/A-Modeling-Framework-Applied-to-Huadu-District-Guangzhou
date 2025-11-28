@@ -32,3 +32,4 @@ The CCD model evaluates the coordination level between ecosystem services and ec
 The CCD model is implemented using Excel-based calculations.
 
 All formulas, variable definitions, and calculation procedures are provided in the associated research paper.
+Additionally, all data sources required for the paper are provided in the Data Resource section to ensure reproducibility.
